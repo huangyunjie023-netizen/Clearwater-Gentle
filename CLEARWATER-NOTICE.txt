@@ -1,0 +1,51 @@
+Clearwater Gentle 1.2.1（澄光）
+================================
+
+基础项目与许可
+--------------
+本包由 Mellow Shader v3.5 源码修改而来，对应提交：
+0f7f5947b7790d10ee27263fb8e814ac7534910a（2026-10-31）
+
+Mellow Shader 作者：TheCMK
+官方源码：https://codeberg.org/TheCMK/mellow-shader
+Mellow 使用 MIT License；原 LICENSE、LICENSE-APACHE 和 read before you edit.txt 均保留。
+本包未使用 Mellow 的截图、Logo 或宣传素材，也不以 Mellow 命名。
+
+效果参考
+--------
+1. MakeUp-UltraFast 9.6b，作者 Javier Garduño。
+   参考方向：太阳方向光、旋转四采样柔影与克制但仍然可见的缝隙光束。
+   官方项目：https://github.com/javiergcim/MakeUpUltraFast
+   官方页面：https://modrinth.com/shader/makeup-ultra-fast-shaders
+
+2. miniature-shader 2.19，作者 ukrech。
+   参考方向：有限步进的屏幕空间反射、命中细化、屏幕边缘淡出与视角加权。
+   官方页面：https://www.curseforge.com/minecraft/shaders/miniature-shader
+   版本页面：https://modrinth.com/shader/miniature-shader/versions
+
+本包的修改在 Mellow 原有管线上完成，没有复制 MakeUp 或 miniature 的函数源码、纹理或完整渲染通道。
+安装和运行本包不需要另外安装上述两个光影包。
+
+主要改动
+--------
+- 默认启用 512 × 512 动态阴影贴图，距离 96，四采样旋转柔影。
+- 阴影浓度 0.75，柔和度 1.5；直射光增益 1.08，环境光系数 0.94。
+- 默认配色水的基础不透明度约 0.25，水雾强度 0.10，波纹强度 0.50。
+- 三个档位统一使用无贴图水体，不再读取原版水纹理，保留 Mellow 水色和轻微程序化波纹。
+- FANCY 使用 10 步视图空间屏幕反射与 3 次二分细化；FAST 为 8 步与 2 次细化。
+- 岸上地形倒影强度由 1.75 微升至 2.0，天空反射保持 0.75，不同步增亮整片水面。
+- 命中后记录实际地形深度供上一帧重投影；命中与历史采样均做双轴边缘淡出，越界回退天空。
+- FANCY 光束强度由 0.55 提至 0.7，采样由 4 次降为 3 次，使光效稍明显并减少约四分之一光束深度采样。
+- 太阳位于镜头后方或画面外时不进行光束步进，FAST 默认关闭体积光。
+- 原版玻璃、染色玻璃、玻璃板和冰面支持 0.35 强度的柔和反射，仅在对应像素复用现有路径。
+- FAST 默认关闭玻璃反射与雨天积水反射；FABULOUS 使用 6 次光束采样和 16＋4 水面反射。
+- FANCY 默认启用 TAA 以减轻细碎倒影和光束闪烁，FAST 关闭 TAA 以降低负载。
+- Bloom 强度降至 0.20；SSAO、彩色光源、POM 等高耗功能默认关闭。
+- 主要颜色缓冲沿用 R11F_G11F_B10F；未新增全分辨率颜色缓冲、独立反射后处理通道或额外阴影贴图。
+
+目标环境与验证范围
+------------------
+针对用户提供的 Minecraft 26.2、Fabric、16 GB 内存与 RTX 3050 环境进行低开销调校。
+提高倒影强度只改变颜色权重，不增加光线采样；去掉水纹理读取和降低光束采样用于换回少量性能。
+1.2 已由用户在 26.2 Fabric、RTX 3050 环境确认整体画面效果；1.2.1 的新微调尚未实机复测。
+包结构、默认选项和 GLSL 静态编译检查不能代替游戏内实测；其他版本兼容状态不变，性能提升幅度不作固定承诺。
