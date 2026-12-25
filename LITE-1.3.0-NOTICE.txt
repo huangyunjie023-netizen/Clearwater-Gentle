@@ -1,0 +1,34 @@
+Clearwater Gentle Lite 1.3.0（澄光·轻量）改动与来源声明
+======================================================
+
+来源与许可
+----------
+本包是 Clearwater Gentle 1.2.1 的派生版本。
+Clearwater Gentle 1.2.1 的作者为 huangyunjie023-netizen，最初由 Kimi（Moonshot AI）
+创建并迭代，基于 Mellow Shader v3.5（作者 TheCMK，对应提交
+0f7f5947b7790d10ee27263fb8e814ac7534910a）。
+
+Mellow 使用 MIT License；原 LICENSE、LICENSE-APACHE、read before you edit.txt、
+CLEARWATER-NOTICE.txt 与许可声明均随本包完整保留，未作修改。
+本包不使用 Mellow 的名称、截图、Logo 或宣传素材，也不以 Mellow 命名。
+原 Clearwater 1.2.1 的详细来源、效果参考与基础改动见 CLEARWATER-NOTICE.txt。
+
+1.3.0 改动概览
+--------------
+- 轻量默认配置：关闭 Bloom、体积光、水波法线、TAA、实体阴影和方块实体阴影；
+  云改为原版云；SSR 由 10＋3 降为 6＋2；阴影贴图 512、阴影距离默认 48。
+- 反射加强：水面天空反射 1.0、地形反射 2.25；玻璃 0.75、普通冰 1.25、
+  浮冰/蓝冰 0.8，并按材质拆分 Fresnel 基底（玻璃 0.04、普通冰 0.08、浮冰/蓝冰 0.06）。
+- 材质拆分：block.10008 只保留玻璃类；新增 block.10009 普通冰、block.10010 浮冰与蓝冰。
+- 积水修复：新增积水反射强度 0.85 与软限幅 1.05，用连续软膝压缩掠射角高光。
+- 雨滴涟漪：新增默认开启的低成本程序化雨滴涟漪（强度 0.5），仅在下雨时生效，
+  同时作用于水面与积水，覆盖主世界、Distant Horizons 与 Voxy 路径。
+- 新增 profile.LITE；旧 FAST/FANCY/FABULOUS 保持不变。
+
+本版改动由用户团队中的 Bot（主 bot 大肥鱼、Eumzyowo、Zhang_Core、IPhcat 等）
+在用户授权下完成；改动清单与静态校验记录见开发工作区。
+
+说明
+----
+当前制作环境没有 Minecraft、Iris、显卡与 GLSL 编译器，1.3.0 仅完成静态结构检查，
+尚未实机加载、编译或性能验证。实际兼容性与帧率需在目标环境确认。
