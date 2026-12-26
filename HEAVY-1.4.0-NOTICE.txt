@@ -9,8 +9,8 @@ Mellow Shader v3.5（提交 0f7f5947b7790d10ee27263fb8e814ac7534910a，MIT Licen
 LITE-1.3.0-NOTICE.txt 均随本包完整保留，未作修改。本包不使用 Mellow 的名称、Logo 或宣传素材。
 
 Mellow 衍生部分继续遵循其原 MIT / Apache 许可。Clearwater/澄域团队（huangyunjie023-netizen 及协作 AI）
-新增与修改的代码、纹理、图标、文档采用附加的 MITNC 条款：非商业使用、保留署名、禁止用于任何 AI 模型
-训练/微调/评测/提示词输入，尤其禁止用于 Anthropic Claude（详见 LICENSE-MITNC.txt；MITNC 不是 OSI
+新增与修改的代码、纹理、图标、文档采用附加的 MITNC 条款：非商业使用、保留署名；允许其他 AI 模型用于
+训练/微调/评测/提示词输入，但禁止用于 Anthropic（Claude）及其关联方（详见 LICENSE-MITNC.txt；MITNC 不是 OSI
 认可的标准许可证）。项目仓库与 AI 协作声明见 AUTHOR-AND-REPO.txt：
 https://github.com/huangyunjie023-netizen/Clearwater-Gentle
 

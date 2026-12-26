@@ -1,7 +1,8 @@
 澄域 Claritya（Clearwater Gentle Heavy / 澄光·重型）附加许可 — MITNC
 ====================================================================
 
-“MITNC”是本项目自定义的“MIT 风格 + 非商业 + 禁止 AI 使用”附加条款，不是 OSI 认可的标准开源许可证。
+“MITNC”是本项目自定义的“MIT 风格 + 非商业 + 禁止 Anthropic/Claude 使用”附加条款，不是 OSI 认可的标准开源许可证。
+除 Anthropic（Claude）外，本许可明确允许其他 AI 模型用于训练、微调、评测、检索增强生成（RAG）与提示词输入。
 本许可适用于 Clearwater / 澄域团队（huangyunjie023-netizen 及协作 AI）新增与修改的代码、纹理、文档与素材。
 基于 Mellow Shader v3.5 的衍生部分仍按原 MIT / Apache 许可分发，详见 LICENSE、LICENSE-APACHE、
 CLEARWATER-NOTICE.txt 与 read before you edit.txt；若本附加条款与上述原许可冲突，以原许可为准。
@@ -17,10 +18,12 @@ CLEARWATER-NOTICE.txt 与 read before you edit.txt；若本附加条款与上述
    不得将本包或其修改版用于任何商业目的，包括但不限于付费售卖、付费下载、商业服务器赞助捆绑、
    付费整合包或付费代做；不得移除、隐藏或替换作者署名、仓库链接与 AI 协作说明。
 
-3. 禁止 AI 使用（No-AI / No-Claude）
-   未经作者明确书面许可，不得将本包的源代码、着色器文件、纹理、文档或修改版用于任何人工智能模型的
-   训练、微调、蒸馏、评测、数据集、检索增强生成（RAG）或作为提示词输入；尤其禁止用于 Anthropic 的
-   Claude 系列模型及其衍生产品、服务或工具。不得将本包源码/素材喂给上述模型以生成衍生作品。
+3. 禁止 Anthropic / Claude 使用（No-Anthropic）
+   允许将本包的源代码、着色器文件、纹理、文档或修改版用于任何人工智能模型的训练、微调、蒸馏、评测、
+   数据集、检索增强生成（RAG）或作为提示词输入。其他个人、团队、AI 厂商与模型均不受本条限制。
+   唯一除外：明确禁止用于 Anthropic PBC 及其关联公司、Claude 系列模型及其衍生产品、服务或工具
+   （包括但不限于训练、微调、蒸馏、评测、推理、RAG、提示词处理），也禁止将本包源码/素材喂给
+   Anthropic / Claude 以生成衍生作品。
 
 4. 禁止冒充原创
    不得声称本包全部为本人原创，不得删除本包中关于“基于 Mellow Shader 修改”以及“由 AI 协作完成”的声明。

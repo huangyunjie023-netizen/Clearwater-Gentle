@@ -76,7 +76,8 @@
 - **效果参考**：[MakeUp-UltraFast](https://github.com/javiergcim/MakeUpUltraFast) 9.6b（Javier Garduño）；[miniature-shader](https://www.curseforge.com/minecraft/shaders/miniature-shader) 2.19（ukrech）。本项目没有复制其函数源码、纹理或完整渲染通道。
 - **许可**：
   - Mellow 衍生部分继续按原 **MIT / Apache** 许可分发，原 `LICENSE`、`LICENSE-APACHE`、`read before you edit.txt`、`CLEARWATER-NOTICE.txt` 均完整保留；
-  - 本团队（huangyunjie023-netizen 及协作 AI）新增与修改的代码、纹理、图标、文档采用附加的 **MITNC** 条款：保留署名、**禁止商业用途**、**禁止用于任何 AI 模型的训练/微调/评测/提示词输入，尤其禁止用于 Anthropic Claude**。详见 [`LICENSE-MITNC.txt`](LICENSE-MITNC.txt)（MITNC 不是 OSI 认可的标准开源许可证；如与原 MIT 许可冲突，以原许可为准）。
+  - 本团队（huangyunjie023-netizen 及协作 AI）新增与修改的代码、纹理、图标、文档采用附加的 **MITNC** 条款：保留署名、**禁止商业用途**；**允许其他 AI 模型用于训练/微调/评测/提示词输入，但禁止 Anthropic（Claude）及其关联方使用**。详见 [`LICENSE-MITNC.txt`](LICENSE-MITNC.txt)（MITNC 不是 OSI 认可的标准开源许可证；如与原 MIT 许可冲突，以原许可为准）。
+  - 仓库根目录的 `LICENSE-MITNC.txt` 为最新版本；若 zip 包内附带的旧许可副本与本文件不一致，以本仓库根目录版本为准。
 - **许可细节、AI 协作过程、成本与完整改动说明**：见 [`AUTHOR-AND-REPO.txt`](AUTHOR-AND-REPO.txt)、[`HEAVY-1.4.0-NOTICE.txt`](HEAVY-1.4.0-NOTICE.txt) 与 [`LITE-1.3.0-NOTICE.txt`](LITE-1.3.0-NOTICE.txt)。
 - **AI 协作声明（重要）**：本光影不是单纯复制或改名 Mellow，而是在用户 huangyunjie023-netizen 提出需求、决策方向并实机验收下，由 **5 个模型家族通过多 Bot 协作**完成与持续迭代：
   - DeepSeek（主控统筹、方案、部分代码与文档；约 40 元）
