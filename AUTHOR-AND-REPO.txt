@@ -1,0 +1,17 @@
+作者、仓库与 AI 协作声明
+========================
+
+项目作者 / 维护者：huangyunjie023-netizen
+GitHub 仓库：https://github.com/huangyunjie023-netizen/Clearwater-Gentle
+
+AI 协作声明
+-----------
+本光影包（澄域 Claritya，原名 Clearwater Gentle Heavy）由项目作者 huangyunjie023-netizen 提出需求、
+决策方向并进行实机验收，具体代码、美术、文档与校验工作由多个 AI 模型通过多 Bot 协作完成，不是
+单纯复制或改名 Mellow Shader。
+
+实际参与模型：DeepSeek（主控 Bot 大肥鱼/部分子 Bot）、Kimi（Moonshot，攻坚 GLSL）、
+GLM / Qwen 系列（脚本、校验、文档、调研、复审）、MiniMax（纹理与图像处理）等。
+基础管线源自 TheCMK 的 Mellow Shader v3.5（MIT），详见 CLEARWATER-NOTICE.txt 与原许可文件。
+
+如果本包帮助到你，欢迎到上面的 GitHub 仓库点星或反馈问题；转载请注明作者与仓库链接。
